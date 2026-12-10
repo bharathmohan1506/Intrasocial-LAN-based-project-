@@ -1,0 +1,40 @@
+{
+  "users": {
+    "bharath": {
+      "username": "bharath",
+      "password_hash": "Y+2Fh4ETJrpmvTvsrMSgdRzBmG2IpCQcfGgN85ZRLVw=",
+      "salt": "H88TKEXvsnGX3AWmd0cl6Q==",
+      "role": "admin",
+      "bio": "team lead",
+      "created_at": "2026-12-10 10:49"
+    },
+    "Mohan Raj": {
+      "username": "Mohan Raj",
+      "password_hash": "+LxZKNMp2iY0BcLwQI69fUSlllZAMXLkrlyrmfudt2k=",
+      "salt": "IT5NXqSRyKyvWxpaILijMA==",
+      "role": "member",
+      "bio": "",
+      "created_at": "2026-12-10 10:58"
+    }
+  },
+  "posts": [
+    {
+      "post_id": "30cd2aca",
+      "author": "bharath",
+      "content": "good",
+      "timestamp": "2026-12-10 10:49:55",
+      "likes": [
+        "Mohan Raj"
+      ],
+      "comments": [
+        {
+          "comment_id": "caf9603e",
+          "author": "Mohan Raj",
+          "content": "good",
+          "timestamp": "2026-12-10 10:58:32"
+        }
+      ]
+    }
+  ],
+  "messages": []
+}
